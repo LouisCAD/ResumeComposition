@@ -82,42 +82,49 @@ object LightResumeData {
         TitledTree.Branch(
             title = Title("Open source authoring", Svg("github")),
             borderGradient = SweepGradient.oss,
-            "[Splitties](https://github.com/LouisCAD/Splitties) (set of mini libraries for Android & KMP dev), 2.4K stars on GitHub",
-            "[refreshVersions](https://github.com/jmfayard/refreshVersions), Gradle plugin, almost 1.6K stars",
-            "[CompleteKotlin](https://github.com/LouisCAD/CompleteKotlin), 265 stars since release in June 2021",
-            "[beepiz-external-control](https://github.com/Beepiz/beepiz-external-control) (IPC on Android)",
-            "[BleGattCoroutines](https://github.com/Beepiz/BleGattCoroutines) (Bluetooth Low Energy GATT client for Android), 448 stars",
+            "[Splitties](https://github.com/LouisCAD/Splitties) (set of mini libraries for Android & KMP dev), 2.5K stars on GitHub",
+            "[refreshVersions](https://github.com/jmfayard/refreshVersions), Gradle plugin, almost 1.7K stars",
+            "[CompleteKotlin](https://github.com/LouisCAD/CompleteKotlin), 328 stars since release in June 2021",
+//            "[beepiz-external-control](https://github.com/Beepiz/beepiz-external-control) (IPC on Android)",
+            "[BleGattCoroutines](https://github.com/Beepiz/BleGattCoroutines) (Bluetooth Low Energy GATT client for Android), 476 stars",
             "Drafts: [CameraCoroutines](https://github.com/Beepiz/CameraCoroutines), [BleScanCoroutines](https://github.com/Beepiz/BleScanCoroutines)",
             "More KT & Gradle projects in [Github/Splitties](https://github.com/orgs/Splitties/repositories)…",
-            "Contributed to various projects, including kotlinx.coroutines"
+            "Contributed to other projects, e.g. kotlinx.coroutines"
         ),
         TitledTree.Branch(
             title = Title("2014-2022 Android app developer at Beepiz (fulltime)"),
-            TitledTree.Branch(
-                title = Title("Technologies used", Svg("code-tags-check")),
-                "Java, Kotlin, coroutines, KMP, Gradle, more…",
-            ),
-            TitledTree.Branch(
-                title = Title("Tasks", Svg("check-all")),
+//            TitledTree.Branch(
+//                title = Title("Technologies used", Svg("code-tags-check")),
+                "Used Java, Kotlin, coroutines, KMP, Gradle, & more…",
+//            ),
+//            TitledTree.Branch(
+//                title = Title("Tasks", Svg("check-all")),
+//            )
                 "Made 7 production apps (alone)",
                 "Ensuring the reliability of 2 life critical apps",
-                "Leveraging accelerometer data across many different devices",
-                "Managing/replacing self-induced legacy code",
-                "Providing a user permission guarded IPC API for customer Android apps to control ours",
+                "Device sensors, BLE, deep OS integrations, IPC",
+//                "Managing/replacing self-induced legacy code",
+                "Stellar legacy code and libraries management",
                 "Keeping Beepiz energy-efficient",
-            )
         ),
         TitledTree.Branch(
             title = Title("2022-2024 Independent"),
-            "Maintain & evolve a paid KMP charting library",
+            "Maintain a commercial KMP charting library",
             "Reduce cloud/server bills with coroutines",
             "Develop a Wear OS Watch Faces app",
             "Generate transparent video with Compose",
         ),
         TitledTree.Branch(
-            title = Title("Public speaking (2017-2024)", Svg("microphone-variant")),
+            title = Title("2024-2026 Android and KMP developer Infomaniak (80%)"),
+            "Reduced RAM usage of SwissTransfer & kDrive",
+            "Increased reliability of apps",
+            "Built a secure cross-app login with IPC and coroutines",
+            "Developed library quality extensions and helpers",
+        ),
+        TitledTree.Branch(
+            title = Title("Public speaking (2017-2025)", Svg("microphone-variant")),
             borderGradient = SweepGradient.speaking,
-            "Gave 29 talks (19 in 🇬🇧 and 10 in 🇫🇷) on Kotlin, coroutines, Android, and WearOS",
+            "Gave 33 talks (19 in 🇬🇧 and 14 in 🇫🇷) on Kotlin, coroutines, Android, and WearOS",
             "Participated in 3 podcast episodes: Android Leaks (twice), and The Developers Bakery"
         )
     )
@@ -127,14 +134,14 @@ object LightResumeData {
         TitledTree.Branch(
             title = Title("Issue reporting", Svg("alert-circle-check-outline")),
             borderGradient = SweepGradient.oss,
-            "[Reported 262 issues on JetBrains YouTrack](https://youtrack.jetbrains.com/issues?q=reported%20by:%20louis.cad), with 188 resolved to date",
-            "[Reported 343 issues on Google's/Android's issue tracker](https://issuetracker.google.com/issues?q=reporter:louis.cognault@gmail.com), with 106 fixed to date",
-            "[Reported 386 external issues on GitHub](https://github.com/search?q=author%3ALouisCAD+-org%3ASplitties+-user%3ALouisCAD&type=issues&ref=advsearch), with 284 closed to date"
+            "[Reported 273 issues on JetBrains YouTrack](https://youtrack.jetbrains.com/issues?q=reported%20by:%20louis.cad), with 199 resolved to date",
+            "[Reported 347 issues on Google's/Android's issue tracker](https://issuetracker.google.com/issues?q=reporter:louis.cognault@gmail.com), with 112 fixed to date",
+            "[Reported 399 external issues on GitHub](https://github.com/search?q=author%3ALouisCAD+-org%3ASplitties+-user%3ALouisCAD&type=issues&ref=advsearch), with 299 closed to date"
         ),
         TitledTree.Branch(
             title = Title("Recognition", Svg("certificate")),
             borderGradient = SweepGradient.google,
-            "[Google Developer Expert](https://g.dev/louiscad) for Kotlin since 2020"
+            "[Google Developer Expert](https://g.dev/louiscad) for Kotlin (2020-end)"
         )
     )
 
